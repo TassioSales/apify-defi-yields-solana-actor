@@ -1,0 +1,12 @@
+{
+  "actorOutputSchemaVersion": 1,
+  "title": "DeFi Yields Output",
+  "type": "object",
+  "properties": {
+    "overview": {
+      "type": "string",
+      "title": "DeFi Yields Overview",
+      "template": "{{links.apiDefaultDatasetUrl}}/items?view=overview"
+    }
+  }
+}
