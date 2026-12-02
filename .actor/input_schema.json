@@ -1,0 +1,42 @@
+{
+  "title": "DeFi Stablecoin & Solana Yields Monitor Input",
+  "type": "object",
+  "schemaVersion": 1,
+  "properties": {
+    "chains": {
+      "title": "Target Blockchains",
+      "type": "array",
+      "description": "Chains to include (e.g. Solana, Base, Arbitrum, Ethereum). Leave empty to include all chains.",
+      "editor": "stringList",
+      "default": ["Solana", "Base", "Arbitrum"]
+    },
+    "stablecoinOnly": {
+      "title": "Stablecoin Pools Only",
+      "type": "boolean",
+      "description": "When enabled, returns only stablecoin pools.",
+      "default": true
+    },
+    "minTvlUsd": {
+      "title": "Minimum TVL (USD)",
+      "type": "integer",
+      "description": "Minimum total value locked in USD.",
+      "default": 1000000,
+      "minimum": 0
+    },
+    "minApy": {
+      "title": "Minimum APY (%)",
+      "type": "number",
+      "description": "Minimum annualized percentage yield.",
+      "default": 2.0,
+      "minimum": 0
+    },
+    "maxItems": {
+      "title": "Maximum Pools",
+      "type": "integer",
+      "description": "Maximum number of top APY pools to return.",
+      "default": 50,
+      "minimum": 1,
+      "maximum": 500
+    }
+  }
+}
