@@ -1,0 +1,17 @@
+{
+  "actorSpecification": 1,
+  "name": "defi-stablecoin-solana-yields-monitor",
+  "title": "DeFi Stablecoin & Solana Yields Monitor",
+  "description": "Fetch live high-liquidity DeFi stablecoin and multi-chain yield pools (Solana, Base, Arbitrum) from DeFiLlama open yields API with configurable TVL, APY, and stablecoin filters.",
+  "version": "1.0",
+  "buildTag": "latest",
+  "meta": {
+    "templateId": "python-start"
+  },
+  "input": "./input_schema.json",
+  "output": "./output_schema.json",
+  "storages": {
+    "dataset": "./dataset_schema.json"
+  },
+  "dockerfile": "../Dockerfile"
+}
