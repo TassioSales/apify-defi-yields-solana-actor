@@ -1,0 +1,36 @@
+{
+  "actorSpecification": 1,
+  "fields": {},
+  "views": {
+    "overview": {
+      "title": "DeFi Yields Overview",
+      "transformation": {
+        "fields": [
+          "chain",
+          "project",
+          "symbol",
+          "tvl_usd",
+          "apy",
+          "apy_base",
+          "apy_reward",
+          "stablecoin",
+          "il_risk"
+        ]
+      },
+      "display": {
+        "component": "table",
+        "properties": {
+          "chain": { "label": "Chain", "format": "text" },
+          "project": { "label": "Protocol", "format": "text" },
+          "symbol": { "label": "Pool", "format": "text" },
+          "tvl_usd": { "label": "TVL (USD)", "format": "number" },
+          "apy": { "label": "APY (%)", "format": "number" },
+          "apy_base": { "label": "Base APY", "format": "number" },
+          "apy_reward": { "label": "Reward APY", "format": "number" },
+          "stablecoin": { "label": "Stablecoin", "format": "boolean" },
+          "il_risk": { "label": "IL Risk", "format": "text" }
+        }
+      }
+    }
+  }
+}
